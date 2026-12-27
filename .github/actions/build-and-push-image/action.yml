@@ -37,7 +37,7 @@ runs:
         password: ${{ inputs.token }}
 
     - name: Image 🐳
-      uses: docker/build-push-action@v5
+      uses: docker/build-push-action@v7
       with:
         push: ${{ inputs.push }}
         tags: ${{ inputs.image_name }}:${{ inputs.image_tag }}
